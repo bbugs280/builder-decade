@@ -730,6 +730,27 @@ PROMPTS = {
         "demand, no people, no hands, no text, no lettering, no numerals, no "
         "printed words anywhere in the frame, no gauges, no charts, no watermark"
     ),
+    # AI-hardware payback post — the number sellers never multiply.
+    # Thesis image: the machine and the stack of money that must be gone BEFORE
+    # payback starts. Two quantities on one bench: the thing that earns, and the
+    # pile of capital sunk into it. No numbers rendered anywhere — the post
+    # carries the arithmetic, the cover carries the idea of capital sitting idle
+    # while a machine slowly repays it.
+    "ai-hardware-payback-math": (
+        "Cinematic still life on a warm dark wooden workbench against a deep "
+        "charcoal background: a compact desktop laser engraving machine at one "
+        "end, its amber work light glowing, lid closed and idle. At the other "
+        "end, a plain unmarked wooden crate sits open, and beside it a neat "
+        "orderly stack of blank sealed envelopes bound with a single plain "
+        "ribbon. A closed ledger book and a simple pencil lie flat between the "
+        "machine and the crate, untouched. Warm soft directional light rakes "
+        "across the workbench from the left, amber and copper tones, moody "
+        "chiaroscuro, volumetric light rays, fine dust drifting in the light, "
+        "deep shadows pooling in the background, photorealistic-illustrative, "
+        "subtle film grain, 16:9 composition, idle capacity beside tied-up "
+        "capital, no people, no hands, no text, no lettering, no numerals, no "
+        "printed words anywhere in the frame, no gauges, no charts, no watermark"
+    ),
     # Printed enclosure tolerances post — the fit, inspected by hand.
     # Thesis image: a printed enclosure opened on the bench with the two metal
     # interfaces that carry the whole argument — a heat-set brass insert (the
