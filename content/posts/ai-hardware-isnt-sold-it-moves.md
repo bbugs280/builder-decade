@@ -2,7 +2,7 @@
 title: "Hardware Isn't Sold, It Moves: The Cash Flow That Kills First-Time Builders"
 translationKey: "ai-hardware-isnt-sold-it-moves"
 date: 2026-11-04T11:00:00+08:00
-lastmod: 2026-11-04T11:00:00+08:00
+lastmod: 2026-11-30T11:30:00+08:00
 draft: false
 tags: ["hardware", "cash flow", "inventory", "physical products", "solo builder", "hardware economics"]
 description: "Software collects before it costs. Hardware pays before it earns. The gap between those two sentences is where first-time hardware builders run out of money, and it is a flow problem, not a sales problem."
@@ -84,6 +84,8 @@ None of this is an argument against building hardware. It is the reason the rewa
 If you are coming from software, you have spent your whole working life in an environment where your customer funds you in advance. That is not a universal truth about business. It is a property of the industry you happened to be in.
 
 The moment you touch a physical product, the direction reverses. Builders who notice this early build small, prove demand cheaply, and stay alive long enough to make something good. Builders who do not, ship a beautiful product and then discover that being right about the design was never the constraint.
+
+If you want the arithmetic for a single machine purchase rather than a whole production run — the payback period a vendor quotes, and the funding requirement they leave out — that is [the next calculation down](/posts/ai-hardware-payback-math/). Same formula, same failure, smaller scale.
 
 ## Sources
 
