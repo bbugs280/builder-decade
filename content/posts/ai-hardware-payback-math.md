@@ -21,6 +21,8 @@ That number is not on the product page. It is the one that decides whether you a
 
 Take a realistic machine purchase. €3,399 desktop laser engraver, selling a €42 personalised chopping board at €26.50 gross margin per unit. This is the worked example a machine vendor published.
 
+If you have already read [how that vendor payback formula gets taken apart](/posts/laser-payback-math/) — the same €3,399 machine, the same Etsy averages — this post covers the line it never computes: how much cash has to be gone before payback starts.
+
 The payback period is:
 
 ```
@@ -63,16 +65,6 @@ Before any machine purchase, write down three numbers rather than one:
 ```
 
 If line 3 is positive, the purchase is not a calculation problem. It is a capital problem, and no amount of extra demand research fixes it. You either need more capital, a smaller machine, a cheaper process, or a pre-order book that funds the run.
-
-## What actually buys you the machine
-
-There are only two honest reasons to buy a machine, and neither is a payback period.
-
-**You already have more demand than process.** You are turning work away, paying someone else to cut, or waiting two weeks on an outsourced job and losing orders to the delay. In that case the payback arithmetic is real, because the volume is already on your books. This is the assumption the vendor formula makes silently and never states.
-
-**You are buying a tool, not an investment.** You want to make things, and €3,399 buys a machine you will enjoy using. That is a hobby-budget decision, and it is completely legitimate. The only mistake is telling yourself afterwards that it was a 0.85-month payback, because it was not, and by month four you will not be able to keep saying it.
-
-What is missing from both is the same thing: **a demand that exists before the machine does.** A machine removes a bottleneck you already have. If you have no orders, the bottleneck is not cutting speed, and nothing you can buy will fix it.
 
 ## If you are building the machine, not buying it
 
