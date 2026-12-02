@@ -71,7 +71,7 @@ That is the real currency here. A $499 template you understand is cheaper than a
 
 So the question is not "is a template worth it." It is: **how much code am I willing to own that I did not write, and can I still read it on a bad day?** Answer that and the price sorts itself out.
 
-*If you are still deciding whether to build or buy in general, [reuse vs rebuild](/posts/reuse-vs-rebuild/) covers the wider decision. For what to charge once the thing is running, see [how to price your SaaS](/posts/solo-saas-pricing/). And for the setup costs that are easy to forget, [the hidden cost of vibe coding](/posts/vibe-coding-hidden-cost/).*
+*If you are still deciding whether to build or buy in general, [reuse vs rebuild](/posts/reuse-vs-rebuild/) covers the wider decision. For what the "saves six to ten weeks" figure actually rests on — and who holds the risk if it is wrong — see [what a boilerplate really saves](/posts/cost-of-not-buying-the-boilerplate/). For what to charge once the thing is running, see [how to price your SaaS](/posts/solo-saas-pricing/). And for the setup costs that are easy to forget, [the hidden cost of vibe coding](/posts/vibe-coding-hidden-cost/).*
 
 ## Sources
 

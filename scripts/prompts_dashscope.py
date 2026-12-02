@@ -845,4 +845,21 @@ PROMPTS = {
         "no lettering, no numerals, no printed words anywhere in the frame, "
         "no readable labels, no logos, no watermark"
     ),
+    "cost-of-not-buying-the-boilerplate": (
+        "Cinematic still life on a warm wooden workbench: a heavy brass stopwatch "
+        "lying face-up with its crystal catching the light, its crown wound and "
+        "its hands stopped; beside it a long curl of pale paper receipt curling "
+        "off the edge of the bench, and behind them a half-assembled clock "
+        "mechanism with exposed brass gears, a loose spring and one small "
+        "unscrewed plate resting flat. The stopwatch is complete and polished; "
+        "the clock is open, its parts scattered in working order but unfinished. "
+        "Warm amber lamplight rakes in from the upper left at a low angle, long "
+        "soft shadows, glowing dust motes suspended in the beam, deep charcoal "
+        "background falling away to black, shallow depth of field, "
+        "photorealistic-illustrative, subtle film grain, 16:9 composition, the "
+        "measured time and the unfinished work weighing against each other, "
+        "no people, no hands, no text, no lettering, no numerals, no clock "
+        "figures or dial markings, no printed words anywhere in the frame, "
+        "no readable labels, no logos, no watermark"
+    ),
 }

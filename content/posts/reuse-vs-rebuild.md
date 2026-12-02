@@ -49,7 +49,7 @@ The villain in this frame isn't SaaS, and it isn't open source. It's **not-built
 
 The test is uncomfortable but simple: **if you stopped working on this one thing entirely, would it hurt the business, or would it hurt your ego?** Commodity work usually only wounds the latter.
 
-Buying is not the safe side of this decision either. A bought starter kit is still code you own and must read — [whether a SaaS template is worth paying for](/posts/saas-template-worth-paying-for/) is the same question one level down.
+Buying is not the safe side of this decision either. A bought starter kit is still code you own and must read — [whether a SaaS template is worth paying for](/posts/saas-template-worth-paying-for/) is the same question one level down, and [the ten-week figure the kit sellers all quote](/posts/cost-of-not-buying-the-boilerplate/) is worth checking before you let it decide anything.
 
 ## The solo-builder version of the rule
 

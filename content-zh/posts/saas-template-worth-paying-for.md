@@ -71,7 +71,7 @@ cover:
 
 所以問題不是「模板值不值得」。問題是：**我願意擁有多少不是我寫的程式碼，而在我狀況最差的那天，我還讀得懂它嗎？** 這題答完，價格自己會排好。
 
-*還在決定該自建還是該買，[重複利用還是重寫](/posts/reuse-vs-rebuild/)講的是更大的那個決定。東西跑起來之後該收多少錢，看[怎麼定價你的 SaaS](/posts/solo-saas-pricing/)。至於容易忘掉的設定成本，[vibe coding 的隱藏成本](/posts/vibe-coding-hidden-cost/)。*
+*還在決定該自建還是該買，[重複利用還是重寫](/posts/reuse-vs-rebuild/)講的是更大的那個決定。至於「省下六到十週」那個數字到底靠什麼撐著、估錯了風險由誰承擔，看[模板真正幫你省下什麼](/posts/cost-of-not-buying-the-boilerplate/)。東西跑起來之後該收多少錢，看[怎麼定價你的 SaaS](/posts/solo-saas-pricing/)。至於容易忘掉的設定成本，[vibe coding 的隱藏成本](/posts/vibe-coding-hidden-cost/)。*
 
 ## 資料來源
 
